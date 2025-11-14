@@ -1,0 +1,1 @@
+"# Lorsque ta commande t'affiche (error: pathspec 'main' did not match any file(s) known to git),c'est parce qu'il y'a aucun fichier et commit dans ton depot. Pour resoudre ce probleme, il faut ajouter un fichier (git add [nom_du_fichier]) et faire un commit (git commit -m "first commit") et nous pouvons ensuite pousser sur le depot (git push -u origin main)" 
